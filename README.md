@@ -5,9 +5,10 @@
 > **Disclaimer: This permanently voids your Knox warranty and can brick your phone. Make sure you have everything important backed up and acknowledge the risks. I am not responsible for what you choose to do with this software. **
 
 > This is based off CVE-2015-1805 and Iovyroot [iovyroot](https://github.com/dosomder/iovyroot).
+
 > Only for the exact firmware listed above. Kernel addresses are hardcoded.
-> The firmware must be BPA1. I was able to downgrade my device from N910VVRU2CPJ2 to N910VVRU2BPA1 firmware over odin. The firmware is not included in this repository.
-> This repository also includes instructions for bootloader unlocking.
+
+> The firmware must be BPA1. I was able to downgrade my device from N910VVRU2CPJ2 to N910VVRU2BPA1 firmware over odin. The firmware is linked but not included in this repository.
 
 ---
 
@@ -38,6 +39,7 @@
 | `samsung_unlock_n4-fix` (unlock tool) | XDA *Note 4 Verizon Bootloader Unlock* thread (`[samsung_unlock_n4-fix.zip](https://xdaforums.com/t/stabilized-process-used-to-unlock-bootloader.3375527/)`) |
 | TWRP for trlte | [twrp.me](https://twrp.me/samsung/samsunggalaxynote4qualcomm.html) — use **3.2.3** on 5.1.1 |
 | Stock BPA1 firmware for downgrade | N910V: [N910VVRU2BPA1_N910VVZW2BPA1_VZW.zip](https://www.androidfilehost.com/?fid=24411628330026105) |
+
 
 
 ## FULL GUIDE (with instructions for obtaining root shell and bootloader unlock):
@@ -155,7 +157,7 @@ step 2). From here you can do what you like, such as installing SuperSu or Linea
 
 ## How it works
 
-A more in-depth technical write-up is in **[docs/HOW-IT-WORKS.md](docs/HOW-IT-WORKS.md)**.
+A more in-depth technical write-up is in **[HOW-IT-WORKS.md](HOW-IT-WORKS.md)**.
 
 | # | Stage | What happens |
 |---|-------|--------------|
