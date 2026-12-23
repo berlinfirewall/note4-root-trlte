@@ -36,7 +36,7 @@
 
 | File | Where |
 |---|---|
-| `samsung_unlock_n4-fix` (unlock tool) | XDA *Note 4 Verizon Bootloader Unlock* thread (`[samsung_unlock_n4-fix.zip](https://xdaforums.com/t/stabilized-process-used-to-unlock-bootloader.3375527/)`) |
+| `samsung_unlock_n4-fix` (unlock tool) | XDA *Note 4 Verizon Bootloader Unlock* thread [samsung_unlock_n4-fix.zip](https://xdaforums.com/t/stabilized-process-used-to-unlock-bootloader.3375527/)` |
 | TWRP for trlte | [twrp.me](https://twrp.me/samsung/samsunggalaxynote4qualcomm.html) — use **3.2.3** on 5.1.1 |
 | Stock BPA1 firmware for downgrade | N910V: [N910VVRU2BPA1_N910VVZW2BPA1_VZW.zip](https://www.androidfilehost.com/?fid=24411628330026105) |
 
