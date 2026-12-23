@@ -4,7 +4,7 @@
 
 > **Disclaimer: This permanently voids your Knox warranty and can brick your phone. Make sure you have everything important backed up and acknowledge the risks. I am not responsible for what you choose to do with this software. **
 
-> This is based off CVE-2015-1805 and Iovyroot [iovyroot](https://github.com/dosomder/iovyroot).
+> This is based off CVE-2015-1805 and [iovyroot](https://github.com/dosomder/iovyroot).
 
 > Only for the exact firmware listed above. Kernel addresses are hardcoded.
 
