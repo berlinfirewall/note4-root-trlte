@@ -29,6 +29,7 @@
 - `odin4` - for downgrading firmware and flashing TWRP later if you want
 
 ### On the phone
+- Enable developer mode and USB debugging
 - **Disable Reactivation Locks**
 
 
